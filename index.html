@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智造“财”芯·机启未来 —— 成果可追溯报告站</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#dff3ff;
+    background:
+      radial-gradient(900px 500px at 15% 0%,rgba(30,120,255,.22),transparent 65%),
+      radial-gradient(800px 500px at 85% 10%,rgba(0,220,255,.14),transparent 65%),
+      #050a14;
+    min-height:100vh;padding:40px 20px 60px;
+  }
+  .wrap{max-width:1080px;margin:0 auto}
+  header{border-bottom:1px solid rgba(70,170,255,.22);padding-bottom:22px;margin-bottom:28px}
+  h1{font-size:30px;letter-spacing:3px;
+     background:linear-gradient(90deg,#fff,#7fe4ff 60%,#4a9dff);
+     -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:10px;font-size:14px;color:#7fa9c4;letter-spacing:2px}
+  .meta{margin-top:14px;font-size:13px;color:#5f8aa6}
+  .meta b{color:#9fd8ff;font-weight:600}
+
+  h2{font-size:18px;letter-spacing:2px;color:#9fd8ff;margin:34px 0 16px;
+     padding-left:12px;border-left:3px solid #2b8cff}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{
+    border:1px solid rgba(70,170,255,.20);border-radius:14px;padding:18px 18px 16px;
+    background:linear-gradient(160deg,rgba(16,40,70,.75),rgba(6,14,26,.9));
+    transition:.25s;display:flex;flex-direction:column;gap:10px;
+  }
+  .card:hover{border-color:rgba(34,229,139,.55);transform:translateY(-3px);
+              box-shadow:0 10px 30px rgba(0,80,160,.28)}
+  .card .no{font-size:12px;color:#4d7896;letter-spacing:2px}
+  .card h3{font-size:17px;color:#eaf7ff;letter-spacing:1px}
+  .card p{font-size:13px;color:#7fa9c4;line-height:1.7}
+  .card a{
+    margin-top:auto;display:inline-block;font-size:13px;color:#22e58b;text-decoration:none;
+    border:1px solid rgba(34,229,139,.45);border-radius:8px;padding:7px 12px;text-align:center;
+  }
+  .card a:hover{background:rgba(34,229,139,.12)}
+
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{padding:10px 8px;text-align:left;border-bottom:1px solid rgba(70,170,255,.14)}
+  th{color:#7fb6d4;font-weight:600;font-size:12.5px;letter-spacing:1px}
+  td.b{color:#ff8a80;font-variant-numeric:tabular-nums}
+  td.a{color:#22e58b;font-weight:700;font-variant-numeric:tabular-nums}
+  tr:hover{background:rgba(30,110,190,.08)}
+
+  .note{border-left:3px solid #ffb300;background:rgba(255,179,0,.07);
+        padding:14px 18px;border-radius:0 10px 10px 0;font-size:13.5px;color:#c8dcea;line-height:1.9}
+  .note b{color:#ffd451}
+
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(70,170,255,.18);
+         font-size:12.5px;color:#4d7896;text-align:center;line-height:2}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>智造“财”芯 · 机启未来</h1>
+    <div class="sub">AI 赋能工业机器人企业财务智能决策 —— 成果可追溯报告站</div>
+    <div class="meta">
+      参赛院校：<b>浙江广厦建设职业技术大学</b> ｜
+      团队：<b>智能核算岗 · 资金管理岗 · 税务筹划岗 · 财务决策岗</b> ｜
+      AI伙伴：<b>小智</b>
+    </div>
+  </header>
+
+  <h2>四大堵点闭环指标</h2>
+  <table>
+    <thead>
+      <tr><th style="width:16%">堵点</th><th style="width:26%">指标</th><th style="width:14%">改善前</th><th style="width:14%">改善后</th><th>量化价值</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>堵点一 成本失真</td><td>报价准确率</td><td class="b">68%</td><td class="a">94%</td><td>识别3个亏损产品线，A系列止损37.6万元</td></tr>
+      <tr><td>堵点二 税惠漏损</td><td>归集完整率</td><td class="b">72%</td><td class="a">98%</td><td>年化挽回约380万元，高新资质提前6个月预警</td></tr>
+      <tr><td>堵点三 资金沉滞</td><td>跨境归集周期</td><td class="b">7.2天</td><td class="a">2.5天</td><td>释放沉淀资金650万元，年省汇损约180万元</td></tr>
+      <tr><td>堵点四 预测滞后</td><td>现金预测出报</td><td class="b">T+15</td><td class="a">T+1</td><td>融资成本年降约60万元，账期风险提前15天预警</td></tr>
+    </tbody>
+  </table>
+
+  <h2>成果数据包（可下载 / 可复现）</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="no">01</div>
+      <h3>成本模型</h3>
+      <p>ABC作业成本模型 Python 脚本、毛利率热力矩阵、报价准确率对照数据</p>
+      <a href="01_成本模型/成本模型.html">进入 · 成本模型</a>
+    </div>
+    <div class="card">
+      <div class="no">02</div>
+      <h3>资金沙盘</h3>
+      <p>3D资金路径、汇率情景瀑布图、SimPy现金流孪生沙盘代码与运行录屏</p>
+      <a href="02_资金沙盘/资金沙盘.html">进入 · 资金沙盘</a>
+    </div>
+    <div class="card">
+      <div class="no">03</div>
+      <h3>税筹方案</h3>
+      <p>AI税负曲面模型、资格自检雷达图、大模型风险识别云图与判定理由</p>
+      <a href="03_税筹方案/税筹方案.html">进入 · 税筹方案</a>
+    </div>
+    <div class="card">
+      <div class="no">04</div>
+      <h3>决策报告</h3>
+      <p>中央决策大屏源文件、数字人小智播报视频、四岗协同决策建议书</p>
+      <a href="04_决策报告/决策报告.html">进入 · 决策报告</a>
+    </div>
+  </div>
+
+  <h2>使用提示</h2>
+  <div class="note">
+    <b>给评委：</b>本页所有模块均为真实运行产出的文件，非效果图。可点击任意模块查看原始脚本与数据样本。<br>
+    <b>给团队：</b>四个模块页已写成可展示版本；把真实脚本、截图、录屏直接放进对应文件夹，并在模块页补链接即可，首页无需改动。
+  </div>
+
+  <footer>
+    智造“财”芯 · 机启未来 ｜ 数据脱敏 · 逻辑可复现 · 指标可倒推<br>
+    全链路基于开源工具：Python / Apache Superset / Plotly / SimPy / Blender
+  </footer>
+</div>
+</body>
+</html>

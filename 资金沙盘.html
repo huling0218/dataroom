@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>堵点三 / 四 · 资金沙盘 · 成果报告站</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#050a14;color:#dff3ff;
+padding:34px 20px 60px;line-height:1.85;font-size:15px}
+.wrap{max-width:820px;margin:0 auto}
+a.back{font-size:13px;color:#22e58b;text-decoration:none;border:1px solid rgba(34,229,139,.4);
+border-radius:8px;padding:6px 14px;display:inline-block;margin-bottom:22px}
+a.back:hover{background:rgba(34,229,139,.12)}
+h1{font-size:25px;letter-spacing:2px;background:linear-gradient(90deg,#fff,#7fe4ff 60%,#4a9dff);
+-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:6px}
+.sub{font-size:13px;color:#5f8aa6;letter-spacing:2px;margin-bottom:24px}
+h2{font-size:16px;color:#9fd8ff;margin:26px 0 10px;padding-left:10px;border-left:3px solid #2b8cff}
+p{color:#b9d3e4;margin-bottom:10px}
+ul{margin:0 0 10px 20px;color:#b9d3e4} li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0 14px}
+th,td{border-bottom:1px solid rgba(70,170,255,.16);padding:9px 8px;text-align:left}
+th{color:#7fb6d4;font-size:12.5px}
+td.a{color:#22e58b;font-weight:700} td.b{color:#ff8a80}
+.box{border-left:3px solid #ffb300;background:rgba(255,179,0,.07);padding:12px 16px;
+border-radius:0 10px 10px 0;font-size:13.5px;color:#c8dcea;margin:14px 0}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← 返回成果首页</a>
+<h1>堵点三 / 四 · 资金沙盘</h1><div class="sub">跨境路径 7.2 天 → 2.5 天 · 现金预测 T+15 → T+1</div>
+
+  <h2>做了一件什么事</h2>
+  <p>用 3D 资金路径动画还原“境外客户→香港 SPV→新加坡 SPV→境内”的现行链路，验证压缩一层 SPV 的可行性；
+  再用汇率情景瀑布图与 SimPy 现金流沙盘，把汇损与账期风险做成可拖动、可预警的前置工具。</p>
+  <h2>关键结果</h2>
+  <table>
+    <tr><th>指标</th><th>改善前</th><th>改善后</th></tr>
+    <tr><td>资金在途周期</td><td class="b">7.2 天</td><td class="a">2.5 天</td></tr>
+    <tr><td>释放沉淀资金</td><td class="b">—</td><td class="a">约 650 万元</td></tr>
+    <tr><td>年化汇损</td><td class="b">波动 ±600 万</td><td class="a">预判精度 ±150 万，年省约 180 万</td></tr>
+    <tr><td>现金预测出报</td><td class="b">次月 15 日（T+15）</td><td class="a">T+1</td></tr>
+    <tr><td>融资成本</td><td class="b">Q3 多支出 85 万</td><td class="a">年降约 60 万</td></tr>
+  </table>
+  <h2>工具与验证</h2>
+  <ul>
+    <li>Blender 粒子光流（金=旧路径 / 青=优化路径）+ DaVinci Resolve 标注时间计数器</li>
+    <li>Plotly + Dash 交互瀑布图，汇率滑块 −5%~+5% 实时联动期末现金</li>
+    <li>SimPy 离散事件仿真 6 个月现金水位，与历史实际偏差 &lt;±5%</li>
+  </ul>
+<div class="box">美元敞口占出口收入 68%（欧元 22%、日元 10%），汇率风险高度集中，建议优先锁定美元。</div>
+</div></body></html>
